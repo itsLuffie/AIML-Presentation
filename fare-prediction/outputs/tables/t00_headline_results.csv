@@ -1,0 +1,12 @@
+result,value
+Clean trips,"2,710,672 of 3,475,226 (78.0%)"
+Train / test,"1-24 Jan (2,071,617 trips) / 25-31 Jan (639,055 trips)"
+Features selected by RFECV,9 of 40 encoded inputs
+Test: Gradient Boosting,"RMSE $2.20, MAE $1.45, R2 0.976"
+Test: Random Forest,"RMSE $2.21, MAE $1.46, R2 0.976"
+Test: Linear (Ridge),"RMSE $3.14, MAE $2.05, R2 0.952"
+Test: Baseline: tariff formula,"RMSE $4.72, MAE $3.56, R2 0.891"
+Test: Baseline: mean fare,"RMSE $14.32, MAE $9.48, R2 -0.001"
+Best model,Gradient Boosting
+Gradient Boosting on all training trips,"RMSE $2.15, MAE $1.41"
+Runtime,10.9 minutes

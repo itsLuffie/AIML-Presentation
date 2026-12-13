@@ -1,0 +1,16 @@
+<section id="rfecv">
+  <p class="kicker">03 · Feature selection</p>
+  <h2>Nine inputs do almost all the work</h2>
+  <div class="split">
+    <div class="narrow">
+      <ul>
+        <li><b>RFECV</b> drops the weakest input, re-scores with 5-fold CV, and repeats from 40 inputs down to 3.</li>
+        <li>The error curve is flat after about 9 inputs. We kept the <b>smallest set within 1% of the best</b>.</li>
+        <li>Kept: distance, both zones, standard and JFK rate codes, hour (sin, cos), Newark drop-off, day of week.</li>
+        <li>Dropped: passengers, vendor, boroughs, weekend and rush-hour flags. Their information is already carried by zone and hour.</li>
+      </ul>
+    </div>
+    <div class="figure"><img src="/_blob/58c07c752addcc634ae8ef67f32dd539" alt="Line chart of cross-validated RMSE against the number of features kept, falling from about $3.00 with 3 features to about $2.64 with 9 features and then flat to about $2.62 with 40 features, with the selected point at 9 marked" style="height:600px;"></div>
+  </div>
+  <aside>Speaker: Utsav. The ranking model is a Random Forest (60 trees, depth 14) on a 30,000-trip sample, so the run stays affordable: one RFECV fit is 38 rounds of 5-fold CV. Why not keep all 40? Fewer inputs means a simpler model that is easier to explain and to supply at booking time, at a cost of under 1% in this check. Recursive feature elimination: Guyon et al. (2002).</aside>
+</section>

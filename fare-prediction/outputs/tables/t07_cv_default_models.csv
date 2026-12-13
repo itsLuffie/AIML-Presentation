@@ -1,0 +1,6 @@
+model,RMSE,MAE,R2,RMSE_std,seconds
+Baseline: mean fare,15.1107,9.8936,-0.0,,
+Baseline: tariff formula,4.6447,3.4259,0.9055,,
+Linear (Ridge),3.1608,2.0092,0.9562,0.0296,1.6105
+Random Forest,2.3404,1.5227,0.976,0.0544,38.2868
+Gradient Boosting,2.2724,1.4989,0.9774,0.0747,4.6205

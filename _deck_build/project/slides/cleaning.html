@@ -1,0 +1,16 @@
+<section id="cleaning">
+  <p class="kicker">01 · Data quality</p>
+  <h2>Cleaning kept 78% of trips, with a reason for every cut</h2>
+  <div class="split">
+    <div class="narrow">
+      <ul>
+        <li><b>Payment type:</b> Flex Fare, no-charge, disputed and voided trips do not carry a metered fare (18.4% of rows).</li>
+        <li><b>Rate code:</b> kept the four metered tariffs; negotiated and unknown codes removed.</li>
+        <li><b>Plausibility:</b> fare $3 to $500, distance up to 100 miles, duration 1 to 180 minutes, known zones, and a fare per mile the meter could produce.</li>
+      </ul>
+      <p class="note" style="margin-top:20px;">Rules were fixed from the data dictionary before modelling, not tuned to the results.</p>
+    </div>
+    <div class="figure"><img src="/_blob/e70e4a0557ad56b643fe6667d05ded46" alt="Bar chart of trips removed at each cleaning step: 640,404 for non card or cash payments, 65,684 for non-metered rate codes, and under 23,000 for each other step, leaving 2,710,672 clean trips" style="height:620px;"></div>
+  </div>
+  <aside>Speaker: Pawan. 3,475,226 raw trips became 2,710,672 clean trips. The biggest cut is payment type: in the 2025 data dictionary payment type 0 is a Flex Fare trip, priced up front, so its fare_amount is not a metered fare. The remaining rules remove refunds (negative fares), meter errors (zero distance), timestamp errors and unknown zones (264 and 265). The last rule removes only 177 standard-rate trips whose fare per mile is impossible under the tariff. Full log: outputs/tables/t02_cleaning_log.csv.</aside>
+</section>

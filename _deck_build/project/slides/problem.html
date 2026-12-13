@@ -1,0 +1,27 @@
+<section id="problem">
+  <p class="kicker">01 · The problem</p>
+  <h2>Can we quote a fair price before the taxi moves?</h2>
+  <div class="split">
+    <div class="col">
+      <ul>
+        <li>Ride-hailing apps show an up-front price; a metered yellow cab does not. Riders, dispatchers and the regulator all benefit from a reliable estimate.</li>
+        <li><b>Target:</b> <b>fare_amount</b>, the metered fare in US dollars (a continuous variable), before tips, tolls and surcharges.</li>
+        <li><b>Inputs:</b> only what is known at booking: pickup and drop-off zones, route distance, pickup time, rate code, passengers.</li>
+        <li><b>Success:</b> beat the published meter tariff on unseen trips, measured by RMSE, MAE and R².</li>
+      </ul>
+    </div>
+    <div class="narrow cards" style="width:520px;">
+      <div class="card accent">
+        <p class="note">Meter tariff (standard rate)</p>
+        <p class="stat" style="font-size:56px; margin-top:8px;">$3 + $3.50/mi</p>
+        <p>plus $0.70 per minute when the cab is slow or stopped in traffic</p>
+      </div>
+      <div class="card">
+        <p class="note">Flat airport fare</p>
+        <p class="stat" style="font-size:56px; margin-top:8px;">$70</p>
+        <p>JFK to or from Manhattan</p>
+      </div>
+    </div>
+  </div>
+  <aside>Speaker: Pawan. A supervised regression problem, as the brief requires: the target is continuous. The tariff on the right is our naive benchmark; a model is only useful if it beats it. Key point for questions: trip_distance in the data is the metered distance; at booking an app would use the routing distance, which is very close for most trips. Trip duration is NOT used as a feature because it is only known once the trip ends.</aside>
+</section>

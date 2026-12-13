@@ -1,0 +1,25 @@
+<section id="repo">
+  <p class="kicker">Code repository</p>
+  <h2>Reproduce every number in this deck</h2>
+  <div class="split">
+    <div class="col">
+      <p class="pill" style="align-self:flex-start; margin-bottom:24px;">Repository link: add the GitHub URL here</p>
+      <h3>How to run</h3>
+      <ul>
+        <li>Python 3.11 or later; <b>pip install -r requirements.txt</b></li>
+        <li><b>python download_data.py</b> fetches the January 2025 trips and the zone table from the TLC site (about 60 MB)</li>
+        <li>Open <b>fare_prediction.ipynb</b> and run all cells. Figures and tables are written to outputs/</li>
+      </ul>
+      <p class="note" style="margin-top:16px;">Fixed random seed (42). A full run takes about 15 minutes on a laptop with 16 GB of memory; the README explains each section.</p>
+    </div>
+    <div class="narrow card" style="width:600px;">
+      <h3>Repository contents</h3>
+      <p style="font-size:26px; margin-top:8px;"><b>README.md</b>: setup, data source, results</p>
+      <p style="font-size:26px; margin-top:16px;"><b>fare_prediction.ipynb</b>: the full analysis, run in order</p>
+      <p style="font-size:26px; margin-top:16px;"><b>download_data.py</b>: data download</p>
+      <p style="font-size:26px; margin-top:16px;"><b>requirements.txt</b>: package versions</p>
+      <p style="font-size:26px; margin-top:16px;"><b>outputs/</b>: 13 figures, 17 tables, summary.json</p>
+    </div>
+  </div>
+  <aside>Replace the pill with the repository URL once the repository is on GitHub. The data files are not committed (too large, and freely downloadable).</aside>
+</section>

@@ -1,0 +1,4 @@
+model,"default, all inputs","default, RFECV subset","tuned, RFECV subset"
+Linear (Ridge),3.1608,3.2252,3.2251
+Random Forest,2.3404,2.3942,2.3296
+Gradient Boosting,2.2724,2.3294,2.3131

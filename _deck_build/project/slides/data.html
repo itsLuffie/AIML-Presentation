@@ -1,0 +1,20 @@
+<section id="data">
+  <p class="kicker">01 · The data</p>
+  <h2>NYC TLC yellow-taxi trip records, January 2025</h2>
+  <div class="cards" style="grid-template-columns:1fr 1fr 1fr; margin-bottom:48px;">
+    <div class="card accent"><p class="stat">3,475,226</p><p>raw trips in one month (Parquet, 19 columns)</p></div>
+    <div class="card accent"><p class="stat">265</p><p>taxi zones, joined to borough and service zone</p></div>
+    <div class="card accent"><p class="stat">10</p><p>columns used: no trip outcome other than the fare</p></div>
+  </div>
+  <div class="split">
+    <div class="col">
+      <h3>Provenance</h3>
+      <p>Published by the NYC Taxi &amp; Limousine Commission from meter and GPS systems supplied by the vendors. Free public data, with a data dictionary and user guide.</p>
+    </div>
+    <div class="col">
+      <h3>Why this dataset</h3>
+      <p>Large and real, with a continuous target, mixed numeric and categorical inputs, and genuine quality problems to clean: an honest test of a regression workflow.</p>
+    </div>
+  </div>
+  <aside>Speaker: Pawan. Source: NYC TLC Trip Record Data (yellow taxi, January 2025) and the Taxi Zone Lookup table, downloaded by download_data.py in our repository. There are no names in the data: location is recorded as one of 265 zones, not exact coordinates. We loaded only the 10 columns we need, which keeps memory low and makes it clear which fields we never touch (tips, tolls, total amount).</aside>
+</section>

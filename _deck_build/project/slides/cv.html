@@ -1,0 +1,19 @@
+<section id="cv">
+  <p class="kicker">03 · Model comparison</p>
+  <h2>Tree ensembles halve the tariff formula's error</h2>
+  <div class="split">
+    <div class="col" style="flex:1;">
+      <table>
+        <tr><th style="width:46%;">5-fold CV, 100k trips</th><th class="num">RMSE</th><th class="num">MAE</th><th class="num">R²</th></tr>
+        <tr><td>Mean fare</td><td class="num">$15.11</td><td class="num">$9.89</td><td class="num">0.000</td></tr>
+        <tr><td>Tariff formula</td><td class="num">$4.64</td><td class="num">$3.43</td><td class="num">0.906</td></tr>
+        <tr><td>Ridge</td><td class="num">$3.16</td><td class="num">$2.01</td><td class="num">0.956</td></tr>
+        <tr><td>Random Forest</td><td class="num">$2.34</td><td class="num">$1.52</td><td class="num">0.976</td></tr>
+        <tr style="background:#FFF4CC; font-weight:600;"><td>Gradient Boosting</td><td class="num">$2.27</td><td class="num">$1.50</td><td class="num">0.977</td></tr>
+      </table>
+      <p class="note" style="margin-top:28px;">Default settings. Gradient Boosting also trained about 8 times faster than the Random Forest (5 s against 39 s per fit).</p>
+    </div>
+    <div class="figure"><img src="/_blob/3c3069f3864f381c2e2773cac9000b44" alt="Dot plot of RMSE for each of five cross-validation folds: tariff formula about $4.64, Ridge about $3.16, Random Forest about $2.34 and Gradient Boosting about $2.27, with folds tightly grouped" style="height:520px;"></div>
+  </div>
+  <aside>Speaker: Utsav. RMSE is in dollars and punishes large misses; MAE is the typical miss; R² is the share of fare variation explained. The fold-to-fold spread is small (standard deviation under 8 cents), so the ranking is reliable, though Random Forest and Gradient Boosting are close. Both tree models beat the tariff formula by about half.</aside>
+</section>

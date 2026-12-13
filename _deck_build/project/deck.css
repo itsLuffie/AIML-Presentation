@@ -1,0 +1,172 @@
+:root {
+  --navy: #14213D;
+  --paper: #FBFBF8;
+  --yellow: #F5B700;
+  --ink: #1A202C;
+  --body: #4A5568;
+  --muted: #718096;
+  --rule: #E2E2DC;
+  --tint: #F1EFE6;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--ink);
+  font-size: 32px;
+  line-height: 1.4;
+}
+
+section {
+  background: var(--paper);
+  padding: 112px 128px 96px 128px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  counter-increment: page;
+}
+
+section.dark {
+  background: var(--navy);
+  color: #FFFFFF;
+}
+
+h1, h2, h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  color: var(--ink);
+  margin: 0;
+}
+
+h1 {
+  font-size: 92px;
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -1px;
+}
+
+h2 {
+  font-size: 60px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+  margin-bottom: 44px;
+}
+
+h3 {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+p {
+  font-size: 30px;
+  line-height: 1.45;
+  color: var(--body);
+  margin: 0;
+}
+
+.kicker {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #9A6F00;
+  margin-bottom: 14px;
+}
+
+.dark .kicker { color: var(--yellow); }
+.dark h1, .dark h2, .dark h3 { color: #FFFFFF; }
+.dark p { color: #D5DBE6; }
+
+ul {
+  margin: 0;
+  padding-left: 36px;
+  font-size: 30px;
+  line-height: 1.4;
+  color: var(--body);
+}
+
+li { margin-bottom: 18px; }
+li::marker { color: #C99500; }
+
+b { color: var(--ink); font-weight: 600; }
+.dark b { color: #FFFFFF; }
+
+.split {
+  display: flex;
+  gap: 64px;
+  flex: 1;
+  align-items: flex-start;
+}
+
+.col { flex: 1; display: flex; flex-direction: column; }
+.narrow { width: 560px; flex: none; }
+
+.figure {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.figure img {
+  width: 100%;
+  height: 700px;
+  object-fit: contain;
+}
+
+.cards {
+  display: grid;
+  gap: 32px;
+}
+
+.card {
+  background: #FFFFFF;
+  border: 2px solid var(--rule);
+  border-radius: 12px;
+  padding: 32px 36px;
+  box-sizing: border-box;
+}
+
+.card.accent { border-top: 8px solid var(--yellow); }
+.card p { font-size: 27px; }
+
+.stat {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 72px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+
+.note {
+  font-size: 24px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.pill {
+  background: var(--yellow);
+  color: var(--ink);
+  font-size: 24px;
+  font-weight: 600;
+  padding: 6px 18px;
+  border-radius: 24px;
+}
+
+table {
+  font-family: 'Inter', sans-serif;
+  font-size: 26px;
+  color: var(--ink);
+  width: 100%;
+}
+
+th {
+  text-align: left;
+  font-weight: 600;
+  background: var(--tint);
+}
+
+.num { text-align: right; }

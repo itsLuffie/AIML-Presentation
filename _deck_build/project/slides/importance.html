@@ -1,0 +1,16 @@
+<section id="importance">
+  <p class="kicker">04 · What drives the prediction</p>
+  <h2>Distance and tariff dominate; the missing piece is traffic</h2>
+  <div class="split">
+    <div class="figure" style="flex:1.15;"><img src="/_blob/c905d2887de34eeb48254bdcd95adc75" alt="Horizontal bar chart of permutation importance on a log scale: shuffling trip distance raises test RMSE by $16.92, rate code by $6.89, hour cosine by $0.33, pickup zone by $0.23, day of week by $0.19, drop-off zone by $0.17, hour sine by $0.11, drop-off borough by $0.04, and the remaining fields by $0.00" style="height:600px;"></div>
+    <div class="col">
+      <p>Shuffling one field at a time and re-scoring shows what the model relies on: <b>distance</b> first, then the <b>rate code</b>, then time and place.</p>
+      <div class="card accent" style="margin-top:36px;">
+        <h3>Upper-bound check</h3>
+        <p>Adding the <b>actual trip duration</b>, which is unknown at booking, cuts test RMSE from <b>$2.20 to $0.88</b>.</p>
+        <p class="note" style="margin-top:16px;">Knowing how long the trip takes would cut the error by 60%: time in traffic is the missing piece.</p>
+      </div>
+    </div>
+  </div>
+  <aside>Speaker: Mohammad Anas. Permutation importance is measured on the test week, so it shows what matters for new trips. Fields at $0.00 were removed by feature selection and are not used by the model. The duration model is NOT deployable: it uses information from after the trip. We show it only to measure how much error is due to unpredictable traffic. That is the strongest argument for adding a live traffic or routing-time estimate in future.</aside>
+</section>

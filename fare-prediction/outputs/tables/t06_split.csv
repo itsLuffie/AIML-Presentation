@@ -1,0 +1,5 @@
+set,trips,mean_fare
+Training period (1-24 Jan),2071617,17.23
+  Development sample,100000,17.17
+  Final training sample,250000,17.24
+Test period (25-31 Jan),639055,16.81

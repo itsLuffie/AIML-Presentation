@@ -1,0 +1,239 @@
+{
+  "cleaning": {
+    "raw_trips": 3475226,
+    "clean_trips": 2710672,
+    "retained_%": 78.0,
+    "steps": [
+      {
+        "step": "Raw data",
+        "rows_remaining": 3475226,
+        "rows_removed": 0
+      },
+      {
+        "step": "Keep card or cash payments",
+        "rows_remaining": 2834822,
+        "rows_removed": 640404
+      },
+      {
+        "step": "Keep metered rate codes 1-4",
+        "rows_remaining": 2769138,
+        "rows_removed": 65684
+      },
+      {
+        "step": "Pickup in January 2025",
+        "rows_remaining": 2769116,
+        "rows_removed": 22
+      },
+      {
+        "step": "Fare between $3 and $500",
+        "rows_remaining": 2754974,
+        "rows_removed": 14142
+      },
+      {
+        "step": "Distance > 0 and <= 100 miles",
+        "rows_remaining": 2739727,
+        "rows_removed": 15247
+      },
+      {
+        "step": "Duration 1-180 minutes",
+        "rows_remaining": 2733064,
+        "rows_removed": 6663
+      },
+      {
+        "step": "Known pickup and drop-off zones",
+        "rows_remaining": 2710849,
+        "rows_removed": 22215
+      },
+      {
+        "step": "Plausible fare per mile (standard rate)",
+        "rows_remaining": 2710672,
+        "rows_removed": 177
+      }
+    ]
+  },
+  "data": {
+    "source": "NYC TLC Yellow Taxi trip records, January 2025",
+    "train_period": "2025-01-01 to 2025-01-24",
+    "test_period": "2025-01-25 to 2025-01-31",
+    "train_pool_trips": 2071617,
+    "dev_sample": 100000,
+    "final_train_sample": 250000,
+    "test_trips": 639055
+  },
+  "features": {
+    "candidate_fields": [
+      "trip_distance",
+      "passenger_count",
+      "pickup_hour",
+      "hour_sin",
+      "hour_cos",
+      "day_of_week",
+      "is_weekend",
+      "is_rush_hour",
+      "is_night",
+      "pu_airport",
+      "do_airport",
+      "same_zone",
+      "cross_borough",
+      "rate_code",
+      "pu_borough",
+      "do_borough",
+      "pu_service_zone",
+      "do_service_zone",
+      "vendor",
+      "PULocationID",
+      "DOLocationID"
+    ],
+    "encoded_inputs": 40,
+    "rfecv_selected": [
+      "trip_distance",
+      "DOLocationID",
+      "rate_code_standard",
+      "PULocationID",
+      "hour_cos",
+      "rate_code_JFK",
+      "hour_sin",
+      "do_borough_EWR",
+      "day_of_week"
+    ]
+  },
+  "cv_default": [
+    {
+      "model": "Baseline: mean fare",
+      "RMSE": 15.1107,
+      "MAE": 9.8936,
+      "R2": -0.0,
+      "RMSE_std": NaN,
+      "seconds": NaN
+    },
+    {
+      "model": "Baseline: tariff formula",
+      "RMSE": 4.6447,
+      "MAE": 3.4259,
+      "R2": 0.9055,
+      "RMSE_std": NaN,
+      "seconds": NaN
+    },
+    {
+      "model": "Linear (Ridge)",
+      "RMSE": 3.1608,
+      "MAE": 2.0092,
+      "R2": 0.9562,
+      "RMSE_std": 0.0296,
+      "seconds": 1.6105
+    },
+    {
+      "model": "Random Forest",
+      "RMSE": 2.3404,
+      "MAE": 1.5227,
+      "R2": 0.976,
+      "RMSE_std": 0.0544,
+      "seconds": 38.2868
+    },
+    {
+      "model": "Gradient Boosting",
+      "RMSE": 2.2724,
+      "MAE": 1.4989,
+      "R2": 0.9774,
+      "RMSE_std": 0.0747,
+      "seconds": 4.6205
+    }
+  ],
+  "tuning": [
+    {
+      "model": "Linear (Ridge)",
+      "combinations": 6,
+      "best_params": "{'alpha': 0.1}",
+      "cv_RMSE": 3.2251,
+      "cv_MAE": 2.0661,
+      "cv_R2": 0.9544,
+      "minutes": 0.0965
+    },
+    {
+      "model": "Random Forest",
+      "combinations": 12,
+      "best_params": "{'max_depth': None, 'max_features': 0.5, 'min_samples_leaf': 3}",
+      "cv_RMSE": 2.3296,
+      "cv_MAE": 1.5213,
+      "cv_R2": 0.9762,
+      "minutes": 1.443
+    },
+    {
+      "model": "Gradient Boosting",
+      "combinations": 32,
+      "best_params": "{'l2_regularization': 1.0, 'learning_rate': 0.05, 'max_iter': 300, 'max_leaf_nodes': 63, 'min_samples_leaf': 20}",
+      "cv_RMSE": 2.3131,
+      "cv_MAE": 1.4995,
+      "cv_R2": 0.9765,
+      "minutes": 2.6832
+    }
+  ],
+  "test": [
+    {
+      "model": "Gradient Boosting",
+      "RMSE": 2.2047,
+      "MAE": 1.4465,
+      "R2": 0.9763,
+      "fit_seconds": 3.4494,
+      "RMSE_95CI": "2.181-2.235",
+      "MAE_95CI": "1.443-1.451"
+    },
+    {
+      "model": "Random Forest",
+      "RMSE": 2.2086,
+      "MAE": 1.4607,
+      "R2": 0.9762,
+      "fit_seconds": 8.1887,
+      "RMSE_95CI": "2.183-2.242",
+      "MAE_95CI": "1.457-1.465"
+    },
+    {
+      "model": "Linear (Ridge)",
+      "RMSE": 3.1362,
+      "MAE": 2.0454,
+      "R2": 0.952,
+      "fit_seconds": 0.6871,
+      "RMSE_95CI": "3.110-3.166",
+      "MAE_95CI": "2.040-2.052"
+    },
+    {
+      "model": "Baseline: tariff formula",
+      "RMSE": 4.7228,
+      "MAE": 3.5643,
+      "R2": 0.8911,
+      "fit_seconds": 0.0,
+      "RMSE_95CI": "4.705-4.740",
+      "MAE_95CI": "3.556-3.573"
+    },
+    {
+      "model": "Baseline: mean fare",
+      "RMSE": 14.3171,
+      "MAE": 9.4815,
+      "R2": -0.0009,
+      "fit_seconds": 0.0,
+      "RMSE_95CI": "14.262-14.370",
+      "MAE_95CI": "9.454-9.508"
+    }
+  ],
+  "best_model": "Gradient Boosting",
+  "gradient_boosting_full_data": {
+    "RMSE": 2.148257745595526,
+    "MAE": 1.40979870202559,
+    "R2": 0.9774652406071523
+  },
+  "duration_upper_bound": [
+    {
+      "model": "Gradient Boosting, pre-trip inputs (deployable)",
+      "RMSE": 2.2047,
+      "MAE": 1.4465,
+      "R2": 0.9763
+    },
+    {
+      "model": "Gradient Boosting + actual duration (not deployable)",
+      "RMSE": 0.8795,
+      "MAE": 0.4547,
+      "R2": 0.9962
+    }
+  ],
+  "runtime_minutes": 10.9
+}

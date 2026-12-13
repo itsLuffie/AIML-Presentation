@@ -1,0 +1,20 @@
+<section id="conclusion" class="dark">
+  <p class="kicker">Conclusion</p>
+  <h2 style="max-width:1500px;">A pre-trip fare estimate within $1.45 on average, using only nine inputs</h2>
+  <div class="cards" style="grid-template-columns:1fr 1fr 1fr; margin-top:20px;">
+    <div class="card" style="background:#1E2D4F; border-color:#2C3E66;">
+      <p class="stat" style="color:#F5B700;">53%</p>
+      <p style="color:#D5DBE6;">lower RMSE than the published tariff formula on the unseen test week ($2.20 against $4.72)</p>
+    </div>
+    <div class="card" style="background:#1E2D4F; border-color:#2C3E66;">
+      <p class="stat" style="color:#F5B700;">0.976</p>
+      <p style="color:#D5DBE6;">R²: tuned Gradient Boosting, with a chronological split and leakage-safe pipeline</p>
+    </div>
+    <div class="card" style="background:#1E2D4F; border-color:#2C3E66;">
+      <p class="stat" style="color:#F5B700;">60%</p>
+      <p style="color:#D5DBE6;">lower RMSE again if trip duration were known: traffic time is the main remaining error</p>
+    </div>
+  </div>
+  <p style="margin-top:56px; font-size:32px;">Fit for a passenger estimate and for flagging unusual fares; not for binding prices or rare out-of-city tariffs.</p>
+  <aside>Speaker: Mohammad Anas, then invite questions from the whole group. 53% = 1 - 2.2047/4.7228. 60% = 1 - 0.8795/2.2047.</aside>
+</section>

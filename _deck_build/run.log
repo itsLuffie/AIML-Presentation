@@ -1,0 +1,4 @@
+[NbConvertApp] Converting notebook Assessment/Assessment 2/fare-prediction/fare_prediction.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 1346798 bytes to Assessment/Assessment 2/fare-prediction/fare_prediction.ipynb
+exit 0 after 665s

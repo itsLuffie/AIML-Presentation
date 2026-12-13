@@ -1,0 +1,10 @@
+step,rows_remaining,reason,rows_removed,% of raw removed
+Raw data,3475226,Source file,0,0.0
+Keep card or cash payments,2834822,"Flex Fare, no-charge, dispute, voided removed",640404,18.43
+Keep metered rate codes 1-4,2769138,"Negotiated, group, unknown removed",65684,1.89
+Pickup in January 2025,2769116,Wrong-month timestamps,22,0.0
+Fare between $3 and $500,2754974,"Refunds, reversals, extreme values",14142,0.41
+Distance > 0 and <= 100 miles,2739727,Meter errors,15247,0.44
+Duration 1-180 minutes,2733064,Timestamp errors,6663,0.19
+Known pickup and drop-off zones,2710849,Unknown location,22215,0.64
+Plausible fare per mile (standard rate),2710672,Fare impossible under the meter tariff,177,0.01

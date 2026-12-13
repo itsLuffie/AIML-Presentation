@@ -1,0 +1,15 @@
+<section id="target">
+  <p class="kicker">02 · Exploration</p>
+  <h2>Distance sets the floor; time in traffic adds the rest</h2>
+  <div class="split">
+    <div class="narrow">
+      <ul>
+        <li>Fares are right-skewed: median $12.10, mean $17.13, a long tail of airport and out-of-city trips.</li>
+        <li>Almost every trip sits on or above the distance-only tariff line. The gap above the line is the per-minute charge in slow traffic.</li>
+        <li>The horizontal band at <b>$70</b> is the JFK flat fare: distance is irrelevant there, so a straight line cannot fit it.</li>
+      </ul>
+    </div>
+    <div class="figure"><img src="/_blob/8ad58ffc19afbbd4b9442108cc8e2b8b" alt="Hexbin density plot of fare against trip distance for 300,000 trips, with the dashed tariff line rising from $3 at a slope of $3.50 per mile and a horizontal band of trips at $70" style="height:680px;"></div>
+  </div>
+  <aside>Speaker: Hari Om. This plot motivated two design choices. First, a model must handle a non-linear pattern (the $70 band), which favours tree-based models. Second, the rate code and airport flags are needed as features. We kept fares above the IQR fence ($33): they are real airport and long trips, not errors, so removing them would make the model fail exactly where fares are highest.</aside>
+</section>

@@ -1,0 +1,13 @@
+issue,rows,treatment,% of raw
+Missing passenger_count / RatecodeID,540149,All are Flex Fare trips (payment_type 0),15.54
+Flex Fare trips (payment_type 0),540149,"Upfront app price, not metered: removed",15.54
+No charge / dispute / voided / unknown payment,100255,Fare not a normal charge: removed,2.88
+"Negotiated, group or unknown rate code (5, 6, 99)",68471,Not a metered fare: removed,1.97
+fare_amount < $3 (below the meter's initial charge),149095,"Refunds, reversals, errors: removed",4.29
+fare_amount > $500,55,Implausible: removed,0.0
+trip_distance <= 0,90893,Meter not run properly: removed,2.62
+trip_distance > 100 miles,162,"Implausible (max seen ~ 277,000): removed",0.0
+Duration < 1 min or > 180 min,41488,Timestamp errors: removed,1.19
+"Unknown pickup/drop-off zone (264, 265)",28357,Location unknown: removed,0.82
+Pickup outside January 2025,22,Wrong month: removed,0.0
+passenger_count = 0,24656,Not entered by driver: treated as missing and imputed,0.71

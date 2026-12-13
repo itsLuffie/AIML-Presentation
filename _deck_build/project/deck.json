@@ -1,0 +1,21 @@
+{
+  "v": 5,
+  "createdOnFiles": {"v": 1, "at": "2026-12-12T13:23:41Z"},
+  "lists": "css",
+  "format": {"v": 1, "shared": ["project/deck.css"]},
+  "title": "Predicting NYC taxi fares: LDS7003M group presentation",
+  "cover": "cover",
+  "order": ["cover", "agenda", "problem", "data", "cleaning", "target", "time", "features", "split", "models", "cv", "rfecv", "tuning", "results", "predicted", "subgroups", "importance", "application", "ethics", "limitations", "conclusion", "repo", "references", "individual"],
+  "sections": {
+    "s1": {"description": "Problem and data: the business question, the TLC trip records and how they were cleaned", "start": "cover"},
+    "s2": {"description": "Exploration and features: what drives a fare, feature engineering, leakage control and the time-based split", "start": "target"},
+    "s3": {"description": "Modelling: baselines, three regression models, cross-validation, feature selection and tuning", "start": "models"},
+    "s4": {"description": "Results and impact: test-week results, error analysis, use, ethics, limitations and conclusion", "start": "results"},
+    "s5": {"description": "Code repository, references and the individual contribution slide", "start": "repo"}
+  },
+  "faces": {
+    "space-grotesk": {"family": "Space Grotesk", "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"},
+    "inter": {"family": "Inter", "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"}
+  },
+  "designSystems": []
+}

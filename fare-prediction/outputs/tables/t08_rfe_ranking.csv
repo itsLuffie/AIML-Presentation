@@ -1,0 +1,41 @@
+feature,rfe_rank,selected
+trip_distance,1,True
+DOLocationID,2,True
+rate_code_standard,3,True
+PULocationID,4,True
+hour_cos,5,True
+rate_code_JFK,6,True
+hour_sin,7,True
+do_borough_EWR,8,True
+day_of_week,9,True
+pickup_hour,10,False
+do_service_zone_EWR,11,False
+passenger_count,12,False
+is_night,13,False
+rate_code_Newark,14,False
+is_weekend,15,False
+do_borough_Queens,16,False
+do_service_zone_Boro Zone,17,False
+rate_code_Nassau/Westchester,18,False
+do_borough_Brooklyn,19,False
+vendor_2,20,False
+is_rush_hour,21,False
+pu_borough_Queens,22,False
+pu_borough_Manhattan,23,False
+do_service_zone_Yellow Zone,24,False
+vendor_1,25,False
+pu_service_zone_Boro Zone,26,False
+pu_airport,27,False
+cross_borough,28,False
+do_borough_Manhattan,29,False
+pu_service_zone_Yellow Zone,30,False
+pu_service_zone_Airports,31,False
+same_zone,32,False
+do_airport,33,False
+do_borough_Bronx,34,False
+do_service_zone_Airports,35,False
+pu_service_zone_Other,36,False
+do_borough_Staten Island,37,False
+pu_borough_Other,38,False
+pu_borough_Brooklyn,39,False
+pu_borough_Bronx,40,False

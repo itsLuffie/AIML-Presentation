@@ -1,0 +1,25 @@
+<section id="features">
+  <p class="kicker">02 · Feature engineering</p>
+  <h2>22 inputs, all known before the trip starts</h2>
+  <div class="split" style="gap:56px;">
+    <div class="col" style="flex:1.6;">
+      <table>
+        <tr><th style="width:30%;">Group</th><th style="width:44%;">Features</th><th>Encoding</th></tr>
+        <tr><td>Distance</td><td>trip_distance</td><td>scaled</td></tr>
+        <tr><td>Time</td><td>hour (sin, cos), day of week, weekend, rush hour, night</td><td>numeric flags</td></tr>
+        <tr><td>Place</td><td>pickup and drop-off zone</td><td>target encoding</td></tr>
+        <tr><td>Place</td><td>borough, service zone, airport, same zone, cross-borough</td><td>one-hot and flags</td></tr>
+        <tr><td>Tariff</td><td>rate code</td><td>one-hot</td></tr>
+        <tr><td>Other</td><td>passengers, vendor</td><td>imputed, one-hot</td></tr>
+      </table>
+    </div>
+    <div class="col">
+      <div class="card accent">
+        <h3>Left out on purpose</h3>
+        <p>Trip duration, tip, tolls, surcharges and total amount are only known after the trip, or are computed from the fare itself. Using them would be <b>target leakage</b>.</p>
+      </div>
+      <p class="note" style="margin-top:28px;">All encoders sit inside a scikit-learn Pipeline, so they are fitted on training folds only.</p>
+    </div>
+  </div>
+  <aside>Speaker: Hari Om. There are 22 raw features, which become 40 model inputs after one-hot encoding. Zone IDs have more than 250 levels, so one-hot encoding would be wide and sparse; target encoding replaces each zone with its average fare, cross-fitted inside the pipeline so a trip never sees its own fare. Category levels were fixed from training days only, with rare levels grouped as Other. Passenger count 0 is treated as missing and imputed.</aside>
+</section>

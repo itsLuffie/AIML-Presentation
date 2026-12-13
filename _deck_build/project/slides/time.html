@@ -1,0 +1,12 @@
+<section id="time">
+  <p class="kicker">02 · Exploration</p>
+  <h2>The same mile costs 42% more at noon than at 4 a.m.</h2>
+  <div style="display:flex; flex-direction:column; gap:36px; flex:1;">
+    <div class="figure" style="flex:none;"><img src="/_blob/d541c590991349f79f3a7da59e30f79b" alt="Left: line chart of median fare per mile by pickup hour, lowest at about $5.46 at 4 a.m. and highest at about $7.76 at 11 a.m. Right: box plots of fare by rate code: standard fares mostly under $30, JFK fixed at $70, Newark around $88 and Nassau or Westchester around $115" style="height:500px;"></div>
+    <div class="cards" style="grid-template-columns:1fr 1fr;">
+      <div class="card"><p><b>Hour of day</b> changes fare per mile through congestion: we encoded it as sine and cosine so 23:00 and 00:00 are neighbours, plus rush-hour and night flags.</p></div>
+      <div class="card"><p><b>Rate code</b> separates whole price regimes. JFK is flat, Newark and Nassau/Westchester are far higher, so it enters the model as a category.</p></div>
+    </div>
+  </div>
+  <aside>Speaker: Hari Om. Median fare per mile goes from about $5.46 at 4 a.m. to about $7.76 at 11 a.m. (table t04). The meter charges by time when the cab is slow, so busy hours cost more per mile. The rate-code panel shows why one linear formula cannot serve every trip.</aside>
+</section>

@@ -1,0 +1,11 @@
+<section id="subgroups">
+  <p class="kicker">04 · Error analysis</p>
+  <h2>Who gets a worse estimate?</h2>
+  <div class="figure" style="flex:none; margin-bottom:36px;"><img src="/_blob/cfc16bad6729c5f27bb03272aba3f332" alt="Four bar charts of mean absolute error on the test week. By distance: $1.00 under 1 mile rising to $2.52 over 20 miles. By pickup service zone: Yellow Zone $1.42, Boro Zone $1.67, Airports $1.69. By time of day: night $1.14 to midday $1.61. By payment: card $1.44, cash $1.52" style="height:440px;"></div>
+  <div class="cards" style="grid-template-columns:1fr 1fr 1fr;">
+    <div class="card"><p><b>Midday and morning</b> trips have the largest errors, most likely because traffic is least predictable then.</p></div>
+    <div class="card"><p><b>Outer-borough pickups</b> miss by $1.67 against $1.42 in Manhattan's Yellow Zone, although as a share of their higher fares the error is smaller (8% against 10%).</p></div>
+    <div class="card accent"><p><b>Rare tariffs fail:</b> 117 Nassau/Westchester trips miss by $22.78 on average. Too few examples to learn from.</p></div>
+  </div>
+  <aside>Speaker: Mohammad Anas. Errors in dollars grow with distance, but as a share of the fare they shrink: 13.6% for trips under a mile, about 3% for trips over 10 miles. Card and cash payers are served almost equally. The Nassau/Westchester result is the clearest case of a group the model serves badly; in deployment those trips should fall back to the tariff rule or a human quote. Full table: t14.</aside>
+</section>

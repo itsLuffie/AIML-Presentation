@@ -1,0 +1,22 @@
+<section id="application">
+  <p class="kicker">04 · Real-world use</p>
+  <h2>How the model could be used</h2>
+  <div class="cards" style="grid-template-columns:1fr 1fr 1fr; margin-bottom:44px;">
+    <div class="card accent">
+      <h3>Passenger app</h3>
+      <p>Show an estimated fare range at booking, such as "$16 to $19", from pickup, destination and time.</p>
+    </div>
+    <div class="card accent">
+      <h3>Regulator</h3>
+      <p>Flag trips whose metered fare is far above the estimate, as a lead for overcharging checks.</p>
+    </div>
+    <div class="card accent">
+      <h3>Fleet planning</h3>
+      <p>Estimate expected revenue by zone and hour to decide where drivers should wait.</p>
+    </div>
+  </div>
+  <div class="card">
+    <p><b>Guardrails:</b> show an estimate, never a binding price. Fall back to the tariff rule for rare rate codes (Nassau/Westchester). Retrain monthly, because tariffs and traffic patterns change.</p>
+  </div>
+  <aside>Speaker: Mohammad Anas. An estimate with a typical miss of $1.45 is useful to a passenger. A flagged trip is only a lead, not proof of wrongdoing: a long fare can have a legitimate cause such as a road closure. Monthly retraining matters because the model learns January 2025 prices and traffic.</aside>
+</section>

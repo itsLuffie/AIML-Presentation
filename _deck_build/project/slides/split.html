@@ -1,0 +1,16 @@
+<section id="split">
+  <p class="kicker">02 · Evaluation design</p>
+  <h2>Train on the past, test on a week the model never saw</h2>
+  <div class="split">
+    <div class="narrow">
+      <ul>
+        <li><b>Training period</b> 1 to 24 January: 2,071,617 trips.</li>
+        <li><b>Test period</b> 25 to 31 January: 639,055 trips, opened once, at the end.</li>
+        <li>Model comparison, feature selection and tuning use 5-fold cross-validation on a 100,000-trip sample of the training period.</li>
+        <li>The chosen model is refitted on a 250,000-trip sample, then on the full training period.</li>
+      </ul>
+    </div>
+    <div class="figure"><img src="/_blob/2b9ce3fae7536b7826a3628321b20458" alt="Bar chart of clean trips per day in January 2025, between about 63,000 and 107,000 per day, with days 1 to 24 marked as the training period and days 25 to 31 as the held-out test period" style="height:560px;"></div>
+  </div>
+  <aside>Speaker: Hari Om. A random split would put trips from the same hour, with the same traffic, in both training and test sets, which flatters the model. A chronological split mimics real use: train on the past, predict the future. Mean fare is $17.23 in training and $16.81 in the test week, so the test week is similar but not identical. Samples are used because cross-validating a Random Forest on 2 million rows is too slow for our laptops; the samples are random and large.</aside>
+</section>

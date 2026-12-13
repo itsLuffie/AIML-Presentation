@@ -1,0 +1,20 @@
+# Raw data is not published: fare-prediction/download_data.py downloads it
+data/
+*.parquet
+
+# Not published: coversheets (personal details) and the university's assessment brief
+coversheets/
+Submission Coversheet 2026.docx
+LDS7003M Group Presentation 26-27.pdf
+
+# Build scratch files
+_deck_build/pptx/deck.pptx
+_deck_build/pptx/deck.pdf
+_deck_build/pptx/*.jpg
+_deck_build/pptx/text.md
+
+# Python / Jupyter / Office
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+~$*

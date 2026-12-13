@@ -1,0 +1,8 @@
+# Raw data is downloaded with download_data.py (too large for the repository)
+data/
+*.parquet
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/

@@ -1,0 +1,7 @@
+model,features,n_inputs,RMSE,MAE,R2
+Linear (Ridge),all inputs,40,3.1608,2.0092,0.9562
+Linear (Ridge),RFECV subset,9,3.2252,2.0662,0.9544
+Random Forest,all inputs,40,2.3404,1.5227,0.976
+Random Forest,RFECV subset,9,2.3942,1.5399,0.9749
+Gradient Boosting,all inputs,40,2.2724,1.4989,0.9774
+Gradient Boosting,RFECV subset,9,2.3294,1.5154,0.9762

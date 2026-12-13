@@ -1,0 +1,17 @@
+<section id="tuning">
+  <p class="kicker">03 · Hyperparameter tuning</p>
+  <h2>Grid search recovered most of the cost of dropping 31 inputs</h2>
+  <div class="split">
+    <div class="col">
+      <table>
+        <tr><th style="width:30%;">Model</th><th style="width:16%;">Grid</th><th>Best settings (5-fold CV)</th><th class="num">CV RMSE</th></tr>
+        <tr><td>Ridge</td><td>6</td><td>alpha 0.1</td><td class="num">$3.23</td></tr>
+        <tr><td>Random Forest</td><td>12</td><td>no depth limit, 50% of features per split, leaf 3</td><td class="num">$2.33</td></tr>
+        <tr style="background:#FFF4CC; font-weight:600;"><td>Gradient Boosting</td><td>32</td><td>learning rate 0.05, 300 trees, 63 leaves, L2 1.0</td><td class="num">$2.31</td></tr>
+      </table>
+      <p class="note" style="margin-top:28px;">Gradient Boosting is chosen: lowest CV error, and faster to train than the Random Forest.</p>
+    </div>
+    <div class="figure" style="flex:0.9;"><img src="/_blob/69a69a1708101810ae70d7a26fe02aa7" alt="Grouped bar chart of CV RMSE for three stages per model. Ridge: $3.16, $3.23, $3.23. Random Forest: $2.34, $2.39, $2.33. Gradient Boosting: $2.27, $2.33, $2.31" style="height:440px;"></div>
+  </div>
+  <aside>Speaker: Utsav. Three bars per model: default settings with all 40 inputs, default with the 9 selected inputs, tuned with the 9 inputs. Being honest: for Gradient Boosting the 9-input tuned model ($2.31) is still about 2% (4 cents) behind the default model on all 40 inputs ($2.27). We accepted that small cost for a model with a quarter of the inputs. Tuning helped the Random Forest most; Ridge has no flexibility to gain. All searches used the same 5 folds and RMSE as the refit metric.</aside>
+</section>

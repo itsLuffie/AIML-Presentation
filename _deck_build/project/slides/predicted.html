@@ -1,0 +1,10 @@
+<section id="predicted">
+  <p class="kicker">04 · Error analysis</p>
+  <h2>Predictions follow the diagonal, airport fares included</h2>
+  <div class="figure" style="flex:none; margin-bottom:36px;"><img src="/_blob/c51302dc9da5283d2c4957f975c2eaad" alt="Left: hexbin of predicted against actual fare for 200,000 test trips, tightly along the perfect-prediction diagonal up to about $100, with a dense point at $70. Right: residuals against distance, centred on zero, mostly within plus or minus $5, with some over-predictions around 22 miles" style="height:500px;"></div>
+  <div class="cards" style="grid-template-columns:1fr 1fr;">
+    <div class="card"><p><b>Residuals are centred on zero</b> at every distance: no systematic over- or under-charging (mean error under 40 cents in every distance band).</p></div>
+    <div class="card"><p><b>The spread is the traffic we cannot see.</b> Two trips of the same length and time can differ by $5 or more because one sat in congestion.</p></div>
+  </div>
+  <aside>Speaker: Mohammad Anas. The $70 JFK point sits exactly on the diagonal: the model learned the flat fare from the rate code. The small cluster of over-predictions near 22 miles is worth investigating further; Newark trips, for example, are over-predicted by $1.88 on average. Mean error by distance band ranges from 7 to 37 cents (table t14).</aside>
+</section>

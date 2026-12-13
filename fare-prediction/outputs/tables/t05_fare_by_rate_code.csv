@@ -1,0 +1,5 @@
+rate_code,trips,median_fare,mean_fare,std_fare
+standard,2618572,12.1,15.23,11.17
+JFK,85052,70.0,70.0,0.22
+Newark,6365,87.4,85.27,20.47
+Nassau/Westchester,683,114.3,102.77,45.41

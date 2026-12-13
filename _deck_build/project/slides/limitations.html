@@ -1,0 +1,25 @@
+<section id="limitations">
+  <p class="kicker">04 · Critical evaluation</p>
+  <h2>Limitations and next steps</h2>
+  <div class="split">
+    <div class="col">
+      <h3>Limitations</h3>
+      <ul>
+        <li><b>One month of data.</b> No seasons, holidays or tariff changes; the test week is only seven days later.</li>
+        <li><b>Metered distance, not planned distance.</b> At booking an app would use a routing estimate, which adds some error.</li>
+        <li><b>Samples for tuning.</b> CV and grid search used 100,000 trips to fit our laptops; larger grids might do slightly better.</li>
+        <li><b>Feature selection cost 2%</b> of CV accuracy for a model a quarter the size: a judgement call.</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h3>Next steps</h3>
+      <ul>
+        <li>Add a <b>predicted travel time</b> from a routing service: the duration check shows this is the largest remaining gain.</li>
+        <li>Train on <b>12 months</b> and test on a later month to check stability across seasons.</li>
+        <li>Predict a <b>range</b>, not one number, using quantile regression.</li>
+        <li>Handle rare tariffs with rules, or collect more examples.</li>
+      </ul>
+    </div>
+  </div>
+  <aside>Speaker: Mohammad Anas. Be ready to defend the choices: why a chronological split, why RMSE as the main metric (fares are in dollars and large misses matter most), and why Gradient Boosting over a tied Random Forest (faster to train).</aside>
+</section>

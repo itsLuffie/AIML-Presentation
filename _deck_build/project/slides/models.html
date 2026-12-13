@@ -1,0 +1,23 @@
+<section id="models">
+  <p class="kicker">03 · Modelling</p>
+  <h2>Two baselines and three regression models</h2>
+  <div class="cards" style="grid-template-columns:1fr 1fr 1fr; margin-bottom:40px;">
+    <div class="card accent">
+      <h3>Ridge regression</h3>
+      <p>A straight-line model with an L2 penalty that shrinks coefficients. Fast and easy to explain, but it cannot bend to fit the airport flat fares.</p>
+    </div>
+    <div class="card accent">
+      <h3>Random Forest</h3>
+      <p>Hundreds of decision trees, each grown on a bootstrap sample with random feature subsets. Their average is stable and captures interactions.</p>
+    </div>
+    <div class="card accent">
+      <h3>Gradient Boosting</h3>
+      <p>Shallow trees added one at a time, each correcting the errors left by the previous ones (scikit-learn's histogram version).</p>
+    </div>
+  </div>
+  <div class="cards" style="grid-template-columns:1fr 1fr;">
+    <div class="card"><p><b>Baseline 1, mean fare:</b> predicts $17 for every trip. Any model must beat it.</p></div>
+    <div class="card"><p><b>Baseline 2, tariff formula:</b> $3 + $3.50 per mile, $70 for JFK. The rule a passenger could apply by hand.</p></div>
+  </div>
+  <aside>Speaker: Utsav. We chose one linear model and two ensembles of trees, so we compare an interpretable model with flexible ones. The tariff formula is the important baseline: if a model cannot beat the published rule, it adds no value. All models share the same preprocessing pipeline and the same cross-validation folds, so the comparison is fair.</aside>
+</section>
